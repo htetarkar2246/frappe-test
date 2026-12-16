@@ -1,0 +1,79 @@
+# Python virtualenv & caches
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node & built frontend assets
+node_modules/
+**/sites/assets/
+*.bundle.*.js
+*.bundle.*.css
+*.map
+
+# Downloaded binaries (Print Designer Chromium)
+chromium/
+
+# Runtime logs, locks, PIDs, Redis dumps, Flow server
+logs/
+archived/
+flow-server/
+**/sites/flow-server/
+**/config/pids/
+**/config/scheduler_process
+**/config/*.acl
+*.lock
+*.pid
+*.rdb
+*.log
+*.sock
+
+# Site secrets, configs, backups, search indexes, and uploaded files
+**/sites/common_site_config.json
+**/sites/currentsite.txt
+**/sites/*/site_config.json
+**/sites/*/private/
+**/sites/*/public/files/
+**/sites/*/locks/
+**/sites/*/logs/
+**/sites/*/task-logs/
+**/sites/*/indexes/
+*.db
+*.duckdb
+*.duckdb.wal
+*.sql
+*.sql.gz
+
+# Upstream Frappe apps (each is already its own Git repo)
+# Remove a line below only if you fork/track that app directly here
+**/apps/frappe/
+**/apps/erpnext/
+**/apps/hrms/
+**/apps/crm/
+**/apps/helpdesk/
+**/apps/telephony/
+**/apps/lms/
+**/apps/insights/
+**/apps/builder/
+**/apps/drive/
+**/apps/wiki/
+**/apps/gameplan/
+**/apps/raven/
+**/apps/education/
+**/apps/lending/
+**/apps/print_designer/
+**/apps/payments/
+
+# Environment & local overrides
+.env
+.env.*
+
+# macOS & IDE files
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+*.swp
+*.swo

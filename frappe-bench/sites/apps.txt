@@ -1,0 +1,17 @@
+frappe
+insights
+payments
+gameplan
+lms
+education
+crm
+print_designer
+wiki
+hrms
+raven
+lending
+telephony
+erpnext
+drive
+builder
+helpdesk

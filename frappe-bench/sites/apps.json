@@ -1,0 +1,171 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "16.65.0"
+    },
+    "erpnext": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "316a03a7b660b672b40f23c75c920128a924669e",
+            "branch": "version-16"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "16.63.0"
+    },
+    "hrms": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "5853ecbd9564134305cd8ea47323f2c273f4840a",
+            "branch": "version-16"
+        },
+        "required": [],
+        "idx": 3,
+        "version": "16.60.3"
+    },
+    "lms": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "52b8c8c6e5e3193d9339d6cb43700131ddf14b83",
+            "branch": "version-16"
+        },
+        "required": [],
+        "idx": 4,
+        "version": "16.7.0"
+    },
+    "payments": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "b51f7a9887e1182d114598f0b8ab3ff06150ca0e",
+            "branch": "version-16"
+        },
+        "required": [],
+        "idx": 5,
+        "version": "16.0.2"
+    },
+    "crm": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "b625726a5a02a1610c8e4d79ddc907a5a7220638",
+            "branch": "version-16"
+        },
+        "required": [],
+        "idx": 6,
+        "version": "16.8.0"
+    },
+    "helpdesk": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "937f42f453c59e0ab4267360a50b687f6d5b3f45",
+            "branch": "version-16"
+        },
+        "required": [],
+        "idx": 7,
+        "version": "16.3.0"
+    },
+    "insights": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "0e9cf3a9a791091377aa38532600d185d874c807",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 8,
+        "version": "3.50.0-dev"
+    },
+    "builder": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "5deec024bf65ab38a24aaaddcc6fcd077d4c58bd",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 9,
+        "version": "1.0.0-dev"
+    },
+    "drive": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "5123b66a91edcb96e07927e7ff5e2f70a3e4b7db",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 10,
+        "version": "0.3.0"
+    },
+    "wiki": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "f79c70a0a022c459b25a8f03c6bd1afa00de3416",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 11,
+        "version": "3.7.0"
+    },
+    "gameplan": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "a750d499c2664bb771c1f8687321740c02895666",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 12,
+        "version": "0.1.56"
+    },
+    "raven": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "7a727dd5644e66305d84d080017710f3b24d30b8",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 13,
+        "version": "3.2.0"
+    },
+    "education": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "322c01dc0937d3f848b7226d4ea929afd1b84c68",
+            "branch": "version-16"
+        },
+        "required": [],
+        "idx": 14,
+        "version": "16.0.1"
+    },
+    "lending": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "4ba1933e27eab0936ee006c624cb37448e437d5f",
+            "branch": "version-16"
+        },
+        "required": [],
+        "idx": 15,
+        "version": "16.8.5"
+    },
+    "print_designer": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "4cc9b40810fe4a1d9e9aff1a0d72e4835c65eafd",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 16,
+        "version": "1.6.5"
+    },
+    "telephony": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "99c0c3b2cbd70246ed33295ebe8548e2ddded17d",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 17,
+        "version": "0.0.1"
+    }
+}
